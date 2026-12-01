@@ -1,0 +1,9 @@
+# Личные материалы проверки и локальные настройки.
+/drafts/
+/config/*settings*.json
+/docs/*build-report.json
+*.html
+*.local.json
+.env
+.env.*
+node_modules/

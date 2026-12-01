@@ -1,0 +1,166 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-servitor",
+  "display_name": "Dawn of War RU — Сервитор",
+  "version": "0.1.0",
+  "description": "Русские реплики Сервитора из Dawn of War для событий работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "language": "ru",
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": [
+    "gaming",
+    "warhammer",
+    "dawn-of-war",
+    "russian",
+    "builder"
+  ],
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/405510.mp3",
+          "label": "Ваше желание?",
+          "sha256": "3feb8023e58046bfa320576dcef213a94ff5cdf000ecdb286641e65bdec6c727"
+        },
+        {
+          "file": "sounds/405523.mp3",
+          "label": "Я здесь, чтобы служить.",
+          "sha256": "a71c3c36f76bff5785bf5b6c09db15c2c95ab2114b9d02a828208294da28efe9"
+        },
+        {
+          "file": "sounds/405521.mp3",
+          "label": "Я жду ваших распоряжений.",
+          "sha256": "0f1cc283a03ce5049e094c43245fc40b16e1dfeb1cea4fb50885a741a50c1119"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/405530.mp3",
+          "label": "Как пожелаете.",
+          "sha256": "152f6081abadc8af1aea3fd5ba41b42afcaa451dbd13e702ebab4c94a8c9b537"
+        },
+        {
+          "file": "sounds/405532.mp3",
+          "label": "Подчиняюсь",
+          "sha256": "122bd3aaac84259198c16c68abf40b67ed765a8ba354deb61a52de9e188adeaa"
+        },
+        {
+          "file": "sounds/405541.mp3",
+          "label": "Запускаю строительство.",
+          "sha256": "2027905ff911eb38013dbd68de5d97aaa4da989398391346879605e349c0b3c7"
+        },
+        {
+          "file": "sounds/405540.mp3",
+          "label": "Запущена программа строительства номер 721.",
+          "sha256": "cb8e91458ae7169e2c0186de31f6d5184b1be8d186ab9508e3967a0ce0e6ea53"
+        },
+        {
+          "file": "sounds/405543.mp3",
+          "label": "Я сделаю все, что пожелаете.",
+          "sha256": "d31f0ed5e93c4577f1a3dd1f86a694533e3ab177db4d38b945b2533e609c70f4"
+        },
+        {
+          "file": "sounds/405542.mp3",
+          "label": "С максимальной скоростью.",
+          "sha256": "27464a404a880bc33edaa0a1c018497b65f81e67fcc9d3783747d5ccf32fab2e"
+        },
+        {
+          "file": "sounds/405522.mp3",
+          "label": "Да, о великолепный?",
+          "sha256": "cdba55e3692a9685fa3bd238f18e5e4954a90919f986f0c4c4e1c469be8c797c"
+        },
+        {
+          "file": "sounds/405520.mp3",
+          "label": "Да, Повелитель?",
+          "sha256": "7d9f8c5049b0d26a08c4272771c8a7168127eee94b54cc12435e61d98aacf993"
+        },
+        {
+          "file": "sounds/405531.mp3",
+          "label": "Да, Повелитель?",
+          "sha256": "597673e55d5565caa873793a35b796985c2eb52cbf06d22274752850f0a8f1a4"
+        },
+        {
+          "file": "sounds/405533.mp3",
+          "label": "Служение - смысл моего существования.",
+          "sha256": "67fa886483a2ab92ac6fc4bd34e511c45fb5a1c439162624d787f64dc00c09cb"
+        },
+        {
+          "file": "sounds/405523.mp3",
+          "label": "Я здесь, чтобы служить.",
+          "sha256": "a71c3c36f76bff5785bf5b6c09db15c2c95ab2114b9d02a828208294da28efe9"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/405521.mp3",
+          "label": "Я жду ваших распоряжений.",
+          "sha256": "0f1cc283a03ce5049e094c43245fc40b16e1dfeb1cea4fb50885a741a50c1119"
+        },
+        {
+          "file": "sounds/405523.mp3",
+          "label": "Я здесь, чтобы служить.",
+          "sha256": "a71c3c36f76bff5785bf5b6c09db15c2c95ab2114b9d02a828208294da28efe9"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/405510.mp3",
+          "label": "Ваше желание?",
+          "sha256": "3feb8023e58046bfa320576dcef213a94ff5cdf000ecdb286641e65bdec6c727"
+        },
+        {
+          "file": "sounds/405521.mp3",
+          "label": "Я жду ваших распоряжений.",
+          "sha256": "0f1cc283a03ce5049e094c43245fc40b16e1dfeb1cea4fb50885a741a50c1119"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/405542.mp3",
+          "label": "С максимальной скоростью.",
+          "sha256": "27464a404a880bc33edaa0a1c018497b65f81e67fcc9d3783747d5ccf32fab2e"
+        },
+        {
+          "file": "sounds/405533.mp3",
+          "label": "Служение - смысл моего существования.",
+          "sha256": "67fa886483a2ab92ac6fc4bd34e511c45fb5a1c439162624d787f64dc00c09cb"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/405531.mp3",
+          "label": "Да, Повелитель?",
+          "sha256": "597673e55d5565caa873793a35b796985c2eb52cbf06d22274752850f0a8f1a4"
+        },
+        {
+          "file": "sounds/405520.mp3",
+          "label": "Да, Повелитель?",
+          "sha256": "7d9f8c5049b0d26a08c4272771c8a7168127eee94b54cc12435e61d98aacf993"
+        },
+        {
+          "file": "sounds/405522.mp3",
+          "label": "Да, о великолепный?",
+          "sha256": "cdba55e3692a9685fa3bd238f18e5e4954a90919f986f0c4c4e1c469be8c797c"
+        },
+        {
+          "file": "sounds/405510.mp3",
+          "label": "Ваше желание?",
+          "sha256": "3feb8023e58046bfa320576dcef213a94ff5cdf000ecdb286641e65bdec6c727"
+        }
+      ]
+    }
+  }
+}
