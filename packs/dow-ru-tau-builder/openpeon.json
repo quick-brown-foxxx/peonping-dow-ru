@@ -1,0 +1,164 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-tau-builder",
+  "display_name": "Dawn of War RU — Строительный дрон",
+  "version": "0.1.0",
+  "language": "ru",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/5e88c8440803368a3faa50f49e582fd09a0da286a9d3f7ee0f049752e72a6958.mp3",
+          "label": "Строительное подразделение готово.",
+          "sha256": "7168dc6a41ac20e302503ec083ecc81b7d0bf5215b17ac2632437ade7300a521"
+        },
+        {
+          "file": "sounds/9925069dabd014d08c1a3ee29833c050b552242572cdec822cdbdc548c0ad5dd.mp3",
+          "label": "Каста Земли сделает свою работу.",
+          "sha256": "7a83d429ebec09c4a3454b3afcc0a00ad22826ded9af9f5d301c4eef65aac39d"
+        },
+        {
+          "file": "sounds/18dccfae5d4127b160ab2766fb049bf4d4ad548bc2b3cb6b44cf072217d51320.mp3",
+          "label": "Готов к строительству.",
+          "sha256": "153cd856d3e6b360ffbb7074e139b5a4a3737f9e193910132f54db0a4c1fd401"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/558df71cb79f65fb560980630901be08d2e10da46915088a40fe21a7a20668f9.mp3",
+          "label": "Я так и сделаю.",
+          "sha256": "897323f3c20af4d8f0f006264b8fc9006d08c0bee0c1e282803faf810ce89288"
+        },
+        {
+          "file": "sounds/d0f91e8f01ee7cc9d27a24089b55854740ffbd469ff87b53a64e2cc9c2fff27d.mp3",
+          "label": "Вас понял.",
+          "sha256": "64b9d4d0ff7fe442bfd82a3b9e65e8bbad857e60079ba7f4f8cfca48afc65a8d"
+        },
+        {
+          "file": "sounds/12ccfb855226239637c5799cf521e1241b27e2f10b948dd3318a7c82199259aa.mp3",
+          "label": "Приказы получены.",
+          "sha256": "caf5c81ceda8e103c3b33faaeb86da6cc73e3767742a30b3981fc76f4e493563"
+        },
+        {
+          "file": "sounds/a1ee093c05ac8d2b54d3ed5a979aa0c0cf3d0490a33dc98c19cc26aad660e111.mp3",
+          "label": "Конструкционная матрица активирована.",
+          "sha256": "f2c018222da43ce87b18a8ebe7d0f9962539d8bbc82d869f25cc1f03c8947d29"
+        },
+        {
+          "file": "sounds/8c16c1d7c3e8975b264253e4bcb45fad958ef505649f1db6528fec9cf7b3aeff.mp3",
+          "label": "Активирую краны.",
+          "sha256": "d67c1b9fd215069617d037dda42716c786a0a508e1f4b2c49dece4c9aa78c1e4"
+        },
+        {
+          "file": "sounds/0e5717553a68a8690f84b44d151563776adccb8a191921fb93f3ad797e98e371.mp3",
+          "label": "Начинаю ремонт.",
+          "sha256": "1c35c91ac3e95b4dbcc05ea918cf62c2d056ded9105b068938c7f04ae7af1fa8"
+        },
+        {
+          "file": "sounds/65b8332da289dd9ea5e8fc6479c9aa24802794db5aa795db2a309c65e0249462.mp3",
+          "label": "Ремонтная машина на подходе.",
+          "sha256": "be203febf490dbefc6f599cf26d2413553890a1b8e9a77273e1783529c653cd7"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/42100bce2eacbf015aefdb9143cac824c783a5908f04e2c2a955a9d9098e59b0.mp3",
+          "label": "Готов.",
+          "sha256": "f432415ec952ed4d31c30d2c14315671bd45156891d588a412105137de847aa6"
+        },
+        {
+          "file": "sounds/0900afab54ce97eb7ccc768f23341b5f2081bbcf46c970131b6cb61ca5614638.mp3",
+          "label": "Возобновление основной программы.",
+          "sha256": "5dba72c23938b837c3f9cdbf0fff4c895e60013444978f26e2a9deddb55d0091"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/2513d04409b7af1566fa081cfbe96498477d40524a5b4750c39828f8150d6675.mp3",
+          "label": "Приказ?",
+          "sha256": "f1a75c9f0c00649c21e8f81de7c77f55b608ac0ea41cda2989deec6a914f2b17"
+        },
+        {
+          "file": "sounds/3c719bb50d3f6d81780909e9a1a2c68290a2985bf74001b12fe5e1656d601bc2.mp3",
+          "label": "Нужна помощь?",
+          "sha256": "03c335ce7d4f07d7caba19e7deecffdefd10a5c11219d688120b23f794e6f328"
+        },
+        {
+          "file": "sounds/d3c579354851ef1ca7413979fd77b4c07193c564ec1cfcb3aa7bacc809f16f7f.mp3",
+          "label": "Ожидаю приказов.",
+          "sha256": "536a1e257a30a1ed51651d8c2aaa59cbad279d281659728788740d38a41f8d8b"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/1e1a44ca86dc1c7747bf115e3e340532e275f36a80d0d8d35b2a7fa4c279284d.mp3",
+          "label": "Системная ошибка!",
+          "sha256": "12ed88df7d04c26267456675fc4cc5a3d8d6d798ecc4fda4cd6682b6fbd349b5"
+        },
+        {
+          "file": "sounds/1759a4fc807e87bfe8ed683ef27f6446c270a47e782129389964a17156cedaef.mp3",
+          "label": "Строительные системы повреждены.",
+          "sha256": "8d70d5af9c4830e17c4798f1c574a09e31dc0495bb44a99b30c3d92a384d4e16"
+        },
+        {
+          "file": "sounds/a70486b11e1ddbae5c9f7a1d385e69ce47a9c2b0614a757c376993ec5bf292e8.mp3",
+          "label": "Критический уровень повреждений.",
+          "sha256": "23f5ac78a2bd0ddb9daca473830fb9a3dd8b803fd05b65cad9e2b4e1ff0f3d32"
+        },
+        {
+          "file": "sounds/1d454afbe1560d7e5e15b93339ae39270c25efe72a4d2d1982dbfa2e6639f93e.mp3",
+          "label": "Тревога! Я не предназначен для боя.",
+          "sha256": "3243c353a2e5b21b23397004fe740097b4b9b76c653aed3fd433463073b301e3"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/a70486b11e1ddbae5c9f7a1d385e69ce47a9c2b0614a757c376993ec5bf292e8.mp3",
+          "label": "Критический уровень повреждений.",
+          "sha256": "23f5ac78a2bd0ddb9daca473830fb9a3dd8b803fd05b65cad9e2b4e1ff0f3d32"
+        },
+        {
+          "file": "sounds/1759a4fc807e87bfe8ed683ef27f6446c270a47e782129389964a17156cedaef.mp3",
+          "label": "Строительные системы повреждены.",
+          "sha256": "8d70d5af9c4830e17c4798f1c574a09e31dc0495bb44a99b30c3d92a384d4e16"
+        },
+        {
+          "file": "sounds/1d454afbe1560d7e5e15b93339ae39270c25efe72a4d2d1982dbfa2e6639f93e.mp3",
+          "label": "Тревога! Я не предназначен для боя.",
+          "sha256": "3243c353a2e5b21b23397004fe740097b4b9b76c653aed3fd433463073b301e3"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/6ecaba50e5b04c9c8325c1669fc49591257d08ddbf4c8f8ac3bd8ab210b33f40.mp3",
+          "label": "В пути",
+          "sha256": "a91214d46a33858d488f3c7641e593da2b39ed879e196afd40c29a3b0aa11dad"
+        },
+        {
+          "file": "sounds/d4760b64f21dc8db3be5d1fc31a26ecd9b05cfa4c0d2250b8314c64815225cae.mp3",
+          "label": "Каждая каста вносит свой вклад в дело Высшего Блага.",
+          "sha256": "6cf5a926e37c8a055afd6dc70f22ab895a0da7b0ded9ef1d6693675fc42859aa"
+        }
+      ]
+    }
+  },
+  "description": "Русские реплики: Строительный дрон (Империя Тау), Dawn of War. Голосовые события работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": ["gaming", "warhammer", "dawn-of-war", "russian", "builder"]
+}

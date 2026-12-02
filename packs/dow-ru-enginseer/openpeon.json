@@ -1,0 +1,204 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-enginseer",
+  "display_name": "Dawn of War RU — Техножрец",
+  "version": "0.1.0",
+  "language": "ru",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/9413b8185bbf44df1591a220f777003c9cc212b94251cbaee3be2dc414a789ca.mp3",
+          "label": "Я храню секреты Машины.",
+          "sha256": "8bd7348758a842a5d66db9f440badf21cd170fa12c022575c526910303ee371a"
+        },
+        {
+          "file": "sounds/3a4b2b7a0b90b5801abc44fa49152e9ca34bf6c719e4c4a7e0d969ba1cce3c3d.mp3",
+          "label": "Я слышу голос Духа Машины.",
+          "sha256": "4293fc222d57bd375559bd83bd419a4b01e81a60198d7b4439313681d242f0a6"
+        },
+        {
+          "file": "sounds/0c227b5a8b3fbbb527c20c1559b82d6698cf7d2f57f4b91afbd9ad02c7a1faba.mp3",
+          "label": "Я счастлив, что вам понадобились мои навыки.",
+          "sha256": "5c5a0e0fb6ab202053e79d2a721fb3a99d2bc86066920c9075fe14f951056f85"
+        },
+        {
+          "file": "sounds/645d0d80dcabbec96c5c30b6108984adfad30878b3272814a46ff4779d5a40c3.mp3",
+          "label": "Я обладаю навыками, которые помогут решить задачу.",
+          "sha256": "a589e4df6701e6dc233793652986a8bea2f725e24b0b3e36ecbbeb1ac9554f09"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/debf16e8654bc52c267ed745f70c08a100e54ae48bf26a955b1104bd1b391004.mp3",
+          "label": "Это займет пару секунд.",
+          "sha256": "504c86271f1493f1ac9fef401b0e80c61ffb2d3366542b0994621e00b30bd6f6"
+        },
+        {
+          "file": "sounds/34d5f8ecc222ed541dfb8b613d7494b32a1b50fde4bb5821c5cf9f49f0e78da9.mp3",
+          "label": "Как угодно, да будет так.",
+          "sha256": "a7f1ddd0c489608e3d666ff84fa3e1a788ea5b822ba7969df72786d3a4d13617"
+        },
+        {
+          "file": "sounds/e9b7c60b5462aaac409f235bc471f6e23e3a54591da916b6edd5e4ce293f46db.mp3",
+          "label": "Исполняю.",
+          "sha256": "0d4c086c22245e499d3ae2be218684da3958132fbd0f152219cdd05bc7196cc5"
+        },
+        {
+          "file": "sounds/1c7fe8f266446de69d6a9b62f710ef5398c867486d84063e041641fde8703a87.mp3",
+          "label": "Конечно.",
+          "sha256": "b6490fb22fb06ea79043f00e746d70712baa9e91728539a505b2783beda451be"
+        },
+        {
+          "file": "sounds/851e0462432fbe1c842fea506fb689eeb6cf05a4ed93bbebbda319ec68ab9fbd.mp3",
+          "label": "Я позабочусь об этом, повелитель.",
+          "sha256": "f41db92a7e46c759ed1e8859fbe80edca1160618b6447883f7099cdec41497af"
+        },
+        {
+          "file": "sounds/214fde98a82ba837c245fc349ddff9eaa255ac613e24e474d84c98ba2acda9cb.mp3",
+          "label": "Начинаю строительство.",
+          "sha256": "3a63bd4f5643cd312270d9bb1fb6a3380f77622ebcb7fcff59b4eedcd0a136f3"
+        },
+        {
+          "file": "sounds/a67eb275ddbe58e9cfba9613518d79bc4cae69b506a848fc304055c2c4b41c85.mp3",
+          "label": "Ах, вы бросили вызов моим знаниям.",
+          "sha256": "553542166df46ba2bd3bd2362d5411fd634127ef526dfa5db708eeec73f2f19c"
+        },
+        {
+          "file": "sounds/66052c4efb6561c52e5ea748e861d9970b19506d98d87db3c11a36ea647a75a7.mp3",
+          "label": "Это воля Духа Машины.",
+          "sha256": "ea795ebe7488e3100575423ec65a0b3a3704329bfb73891bb92eebec26c5505f"
+        },
+        {
+          "file": "sounds/0ed00b622438a968fb857045cd502dccbcb5773e557e3bb44f7988d237845f5b.mp3",
+          "label": "За Императора!",
+          "sha256": "a852432dd1c06aaec18ec8f1b44cd28e673e9b88eb5e95863074e3f5ae343a31"
+        },
+        {
+          "file": "sounds/d335116430ab4173fbf86a1c7bcc39d0457194153b0dcb12118b7cc09f4bcfc9.mp3",
+          "label": "Вперед!",
+          "sha256": "b1581e30ca0ded929b5ff73a895d5cd5fa6be4c5c3091d879694108f17515f0e"
+        },
+        {
+          "file": "sounds/2bda6deced7dfb5e7af968e6dc7b4f884730e353cb4718b5264f582015948d49.mp3",
+          "label": "Я ослаблю боль машины.",
+          "sha256": "dcc257ef447e283416b0277f5a2ce44df4ff78b3716bbe69360c2ac90d82d576"
+        },
+        {
+          "file": "sounds/ae431f9548c3e421db1e532a8e50408290b12c99f8256e7f4beea42de86ba728.mp3",
+          "label": "Для ремонта потребуется время.",
+          "sha256": "fff561fb1d7236948007cb0c1228b13574de267a0ac156b5d864b3f60e4e1ac9"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/bc1204ac89dd57e032b43b2a8fd0886e685f24b7685c43e4f94503f0ad03149c.mp3",
+          "label": "Ремонт закончен и я готов к несению службы, сэр.",
+          "sha256": "9b4bc57a407acb80c1dc60d5c81a923e646901dec5c3a8fb5a36ae33de2a1e15"
+        },
+        {
+          "file": "sounds/9413b8185bbf44df1591a220f777003c9cc212b94251cbaee3be2dc414a789ca.mp3",
+          "label": "Я храню секреты Машины.",
+          "sha256": "8bd7348758a842a5d66db9f440badf21cd170fa12c022575c526910303ee371a"
+        },
+        {
+          "file": "sounds/645d0d80dcabbec96c5c30b6108984adfad30878b3272814a46ff4779d5a40c3.mp3",
+          "label": "Я обладаю навыками, которые помогут решить задачу.",
+          "sha256": "a589e4df6701e6dc233793652986a8bea2f725e24b0b3e36ecbbeb1ac9554f09"
+        },
+        {
+          "file": "sounds/8491f37860470baa41c14cd69bd08d6b552dbee933bbd37354371610326d63ae.mp3",
+          "label": "Поле боя вновь ждет нас!",
+          "sha256": "0ae30d8ed57f228848d1ead9a79e65ba080da4c1b0df214b7dc20832cca139af"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/f164f8446d843e9d5264e96b8a6514348d4c1995ef49d1448bd6d2461938090a.mp3",
+          "label": "И что же я могу им противопоставить?",
+          "sha256": "163361a958d9b938bc5f50706c38a786f70b0704b7ef406eb45926bfebd48238"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/3918762f9a298dc20f1a61246d9b0445e0218cd09a767369510c08a0c082317f.mp3",
+          "label": "Мы проиграли сегодня... бежим!",
+          "sha256": "feb5698a750eac3cefa559604656d6470798f6162aad5c147b90ade323645e85"
+        },
+        {
+          "file": "sounds/29a72b54f4a318992749784a2f0fd6ea866df7218033905edabf9c5871cedf72.mp3",
+          "label": "Я окружен!",
+          "sha256": "3fd62239b3a884b19e1b8132fe24bfaa671ac4f2ef7614d909e119da5f873774"
+        },
+        {
+          "file": "sounds/1074407103629d2c5031ce42e01b411436c1d10414932feb25b8bb9b993d7f9c.mp3",
+          "label": "На меня напали!",
+          "sha256": "ef77bbd60796082e3c8895d7404110c3a12f242b58d49777f0f6ce0ed2d1c0fb"
+        },
+        {
+          "file": "sounds/dcf182b74ca68f06f77d7adb3a4ca16c2e70bb86d5dbb54b594e36571df1fbcc.mp3",
+          "label": "Моя воля слабеет!",
+          "sha256": "06a002f79f4fa801ead3b8d787a8199da9888228987a2fca752ef73fc801e639"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/dcf182b74ca68f06f77d7adb3a4ca16c2e70bb86d5dbb54b594e36571df1fbcc.mp3",
+          "label": "Моя воля слабеет!",
+          "sha256": "06a002f79f4fa801ead3b8d787a8199da9888228987a2fca752ef73fc801e639"
+        },
+        {
+          "file": "sounds/29a72b54f4a318992749784a2f0fd6ea866df7218033905edabf9c5871cedf72.mp3",
+          "label": "Я окружен!",
+          "sha256": "3fd62239b3a884b19e1b8132fe24bfaa671ac4f2ef7614d909e119da5f873774"
+        },
+        {
+          "file": "sounds/1074407103629d2c5031ce42e01b411436c1d10414932feb25b8bb9b993d7f9c.mp3",
+          "label": "На меня напали!",
+          "sha256": "ef77bbd60796082e3c8895d7404110c3a12f242b58d49777f0f6ce0ed2d1c0fb"
+        },
+        {
+          "file": "sounds/3918762f9a298dc20f1a61246d9b0445e0218cd09a767369510c08a0c082317f.mp3",
+          "label": "Мы проиграли сегодня... бежим!",
+          "sha256": "feb5698a750eac3cefa559604656d6470798f6162aad5c147b90ade323645e85"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/324b9e9b9bc58e928b0f762020e23481595e844d1599389fbbd6e03b5b1b367f.mp3",
+          "label": "Я должен поторопиться.",
+          "sha256": "9641bb80c79ca40819f74b002a97ffb03c0e103ce3a898ae7e72f3073a881c3d"
+        },
+        {
+          "file": "sounds/99e46ad28808e7300fe16653a8508e3ccb40a79a16b7d4992e5e1451dc42200c.mp3",
+          "label": "Я буду быстр... насколько возможно.",
+          "sha256": "e5956f28c940f262bba0540fc92a39f4510fbab7f3b4d5afdc7119f25b39e8b8"
+        },
+        {
+          "file": "sounds/3373edefb3a894412adc41abf53ae6fcd5e75e7e51c4b4fcba6567725e842907.mp3",
+          "label": "Император защитит меня!",
+          "sha256": "4a387fde2f37e623bd1142b83b4dd17c21f388c3d374ca6e4086d8c721cb24b5"
+        }
+      ]
+    }
+  },
+  "description": "Русские реплики: Техножрец (Имперская Гвардия), Dawn of War. Голосовые события работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": ["gaming", "warhammer", "dawn-of-war", "russian", "builder"]
+}

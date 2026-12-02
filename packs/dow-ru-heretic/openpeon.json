@@ -1,0 +1,149 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-heretic",
+  "display_name": "Dawn of War RU — Еретик",
+  "version": "0.1.0",
+  "language": "ru",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/78c529345d68e78aff9874aa6d1c137094a9dcbb5e806ddbb0bfff4300a1831b.mp3",
+          "label": "Я пришел служить своему господину.",
+          "sha256": "14acfa8d8022466646b18b6e35954bdd92c225fa7e2dbb926a91ff0944cda2fe"
+        },
+        {
+          "file": "sounds/a457c719638714512c1564e1ed8cc1a6facd788cf7a11ffc62d86f2abf506b3a.mp3",
+          "label": "Я отдам все за Великую Силу.",
+          "sha256": "0ad29baf650f0a4bcd6d7c35821116d147ea55da50d7e012f52c074b9d6d6a76"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/d6b0c6469b2fdf17062d94117df83fb38b0a6e2140badf0625a98e3b55b44982.mp3",
+          "label": "Как пожелаете.",
+          "sha256": "08d837258a364bd1ecf9eed6c70e058f1beab597fe3162cab2eb28cf884c9871"
+        },
+        {
+          "file": "sounds/72af7a2f23e1458c2608a5459fc284e7aa75028ab5d44011276c82e28a6d0871.mp3",
+          "label": "Да, да, конечно",
+          "sha256": "93c64d8ee74045205b4dae69602e5e81d3ba90959c5d434c6e927671fb0d54a9"
+        },
+        {
+          "file": "sounds/77ed44c97742387f6764e5d9accb4e0128f4d0ed849354d335a8686abce3ac6b.mp3",
+          "label": "Все, что только попросите, повелитель.",
+          "sha256": "e2813def503c41d0151dfe6c02d8a1863d7ee6e3518d9ab9c1c4b09c2e6d4df0"
+        },
+        {
+          "file": "sounds/ca1743eb406768d65c9d645279c62ef6e1a710f909386b578a944a072b858b16.mp3",
+          "label": "Я исполню вашу волю!",
+          "sha256": "eac74254c53c9c2ae5703113b2c8593b5bed601548eda9eb4590ce18c07a80ad"
+        },
+        {
+          "file": "sounds/94b798439bd5e0c933f78217cab4cdb2776811622e4822beba23720c31dc055c.mp3",
+          "label": "Да! Да! Сию минуту!",
+          "sha256": "623824704a9c65829ac01986874a7e6f6cd0ebf1d02cd174103effdd8d25985d"
+        },
+        {
+          "file": "sounds/80cdc9b9b555142fb6aa73e991c5c39623f9efab1f5881031c9efa3ca0791895.mp3",
+          "label": "Я обязательно это построю.",
+          "sha256": "e8ec861e9b2b403b19079a2e62e6fe67dfd7b8376aaaa72785d5d045e9b63fe9"
+        },
+        {
+          "file": "sounds/bee091a04cbd0f06f210d397e1b07c1ad779579fe9560122429205df70ab8346.mp3",
+          "label": "Конечно, повелитель.",
+          "sha256": "143bdeb1f8c762837cd4b837ebd2294151a9c35c124c57c935245997c53a2854"
+        },
+        {
+          "file": "sounds/2ff8aef85b5539785989cd6553e3df405c771ee2b531c7b728f2e25076f491e5.mp3",
+          "label": "Спасибо, спасибо, Хозяин.",
+          "sha256": "3ba60563866ed527c67797650e10baf28ebd1605a55b7843ea3fb959e1a7c524"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/1fed3626877b7f6925e36b095731204174d209cc34955021ee34b2b74faa876a.mp3",
+          "label": "Я служу!",
+          "sha256": "e4ad37734e41fa72c8704744137bc1184221db97bd5ecca8f28029c112bb6a2e"
+        },
+        {
+          "file": "sounds/9edc1588cedafe6cfed4e6ee5d91604c2f75e8bbcfe68d33389c6a8000cbe870.mp3",
+          "label": "Мы служим Темным Богам.",
+          "sha256": "2d022b39fb2068710805f65c23b1c8eb225edef72204ac8e8f6e598b33f9ecad"
+        },
+        {
+          "file": "sounds/78c529345d68e78aff9874aa6d1c137094a9dcbb5e806ddbb0bfff4300a1831b.mp3",
+          "label": "Я пришел служить своему господину.",
+          "sha256": "14acfa8d8022466646b18b6e35954bdd92c225fa7e2dbb926a91ff0944cda2fe"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/e3237b01d41505d5aaedde89a0ea37e163eefe98cc4a57fe18f7a5c995436033.mp3",
+          "label": "Благослови нас, о великий.",
+          "sha256": "1d3b042242a0fe884c8333c13031133d5947be6582be8e96f44c68b954731bf3"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/bc174f65a308253ef077173072661bddcf5d42ce39edeb8840750a41713e29fe.mp3",
+          "label": "Моя жизнь - вечная мука.",
+          "sha256": "eb4bba3337b7c7988152a473b9f526c9ad5efda12cfccc1899d637b6fc041a4c"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/bc174f65a308253ef077173072661bddcf5d42ce39edeb8840750a41713e29fe.mp3",
+          "label": "Моя жизнь - вечная мука.",
+          "sha256": "eb4bba3337b7c7988152a473b9f526c9ad5efda12cfccc1899d637b6fc041a4c"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/062e2182f03a4fa721b8ab3a8ca5746d9867a551d9c558f34f579d7722d661a3.mp3",
+          "label": "Да-да-да-да-да, мы будем работать быстрее.",
+          "sha256": "3dd8fa51518d3335bfc9a15250e02262c7d0130747b4eb2548c75a102f6aefee"
+        },
+        {
+          "file": "sounds/94b798439bd5e0c933f78217cab4cdb2776811622e4822beba23720c31dc055c.mp3",
+          "label": "Да! Да! Сию минуту!",
+          "sha256": "623824704a9c65829ac01986874a7e6f6cd0ebf1d02cd174103effdd8d25985d"
+        },
+        {
+          "file": "sounds/72af7a2f23e1458c2608a5459fc284e7aa75028ab5d44011276c82e28a6d0871.mp3",
+          "label": "Да, да, конечно",
+          "sha256": "93c64d8ee74045205b4dae69602e5e81d3ba90959c5d434c6e927671fb0d54a9"
+        },
+        {
+          "file": "sounds/cf2a67282aa91ee926db60c72a7b0dd9379650aa7b4e8f2ddeb94a884846f836.mp3",
+          "label": "Все, что угодно.",
+          "sha256": "4f8127c1c362c3a8bca7907fe9bba15e9d3b898b78e8d306807510aa3f65577c"
+        },
+        {
+          "file": "sounds/bffb1404191712f52db0c65aba7404057da8299e48c19be97d5ab9cc5f51001c.mp3",
+          "label": "Клянусь, я всё сделаю.",
+          "sha256": "d0cf3328df81379999e8cd95909800c17d60c6ea164d10da49645b2522386430"
+        }
+      ]
+    }
+  },
+  "description": "Русские реплики: Еретик (Космодесант Хаоса), Dawn of War. Голосовые события работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": ["gaming", "warhammer", "dawn-of-war", "russian", "builder"]
+}

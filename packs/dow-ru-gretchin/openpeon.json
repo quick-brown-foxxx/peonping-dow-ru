@@ -1,0 +1,274 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-gretchin",
+  "display_name": "Dawn of War RU — Гретчины",
+  "version": "0.1.0",
+  "language": "ru",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/b4747e15b26428612e15fdf2ca2d46977b560262e4b425222f604cfba91d9aa4.mp3",
+          "label": "Гретчины готовы!",
+          "sha256": "dd1eb2c24e06f15730d4a8ab486843c0ee7578c7bc1b44499953eaaaa5581e3c"
+        },
+        {
+          "file": "sounds/6db4c32737abe07b344e366fcbce038879a519c7fb025071728a52d5e24f780f.mp3",
+          "label": "Ась? Кто тут?",
+          "sha256": "5659af84c42e1330e0cb7de46231ab854833365b62492199eed29bef9cd49b21"
+        },
+        {
+          "file": "sounds/8a4f84ed5ea938956cd70556a2b3e33d64dd91d1443097c6d886d18b92816135.mp3",
+          "label": "Да?",
+          "sha256": "253fba68590729333d0ac265b2d29443d3b4c703599e790254d3410973b7f08a"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/02fe2e4de68292b554e1d1dcdc712be4630c565e1dcfe4a894f80afa9b1d20dc.mp3",
+          "label": "Ну ладно!",
+          "sha256": "90688db19aae796fbf3d56c2b94d6aad87cca69ae6f2556c4cf9e570f0f77d23"
+        },
+        {
+          "file": "sounds/538cdd0b122dead7d5bd492e98b2678092736edf806aed8393cc7d7753dfb359.mp3",
+          "label": "Да, да! Верно!",
+          "sha256": "f47a2cc4d59cf777f8298fc365481be0a26dfe09d80a4380677fcba06836805f"
+        },
+        {
+          "file": "sounds/58c1b81aeb07af2b12c714b5ed83bd2869d33d70c31b61098808300108d5ae57.mp3",
+          "label": "Ладно, хорошо.",
+          "sha256": "436a09c9174efd37b08f6d24ff793c22fd36fedad532ff70662cebeed9945265"
+        },
+        {
+          "file": "sounds/0579c2ecd7e544a055f1427680faf153caa4924286cf4f3cd484bad649150549.mp3",
+          "label": "Уже топаем.",
+          "sha256": "f2e6c7afffa2520b721b9314b792cddff0794661b63746eedf396b1fba16e510"
+        },
+        {
+          "file": "sounds/a232912dc11fd5047bbf068bfd796777e9dd7cc76813a888bdfd7ce7eec0207a.mp3",
+          "label": "Сейчас всё соорудим!",
+          "sha256": "b3e6d03b3c9d3bfaa00bd5bff328ce8aaee70fff9f39e8d7b7c3c6cf000427a7"
+        },
+        {
+          "file": "sounds/530fde72c21e05f998db01959abe99dba2f17657a8e5042353d129a9d482206d.mp3",
+          "label": "Строим крепко и красиво!",
+          "sha256": "d1671e03174fbd30044878206086c5dd7dfe5cced2fbff3d387bdc98eee2aaa4"
+        },
+        {
+          "file": "sounds/4275e78cb50edb90cf1f9e36dc97639e6e6fed18ce78f6f2b8da2a6e133334e9.mp3",
+          "label": "Пора чего-нибудь построить!",
+          "sha256": "38b5c08fa280dd9328fd23d4a5c44dd371f4b98d31b9c93b1d896024c2f6900b"
+        },
+        {
+          "file": "sounds/ed8a76e959ec84e40016a393085806257787f00190a5fa198c164dbae3ccf0b2.mp3",
+          "label": "Сделаем.",
+          "sha256": "dbff0cc5822ee72fad4e3d2a656d87abb4a91261c7fcc27151a7f866747c6ded"
+        },
+        {
+          "file": "sounds/2c6bc1e506d9ffdd09eef6a7b115bec073260f5c904f32a721f53f2935f7313e.mp3",
+          "label": "Вперед!",
+          "sha256": "8014470a4685eea325800b00ae0a9976c0be4bc54fcb256ae0604624d6c29148"
+        },
+        {
+          "file": "sounds/17d867d8f374754b48b6edef2a5b38aeb438dd852fe2e0441faac9b5089b102e.mp3",
+          "label": "Ага!",
+          "sha256": "1264e6a6893fca35ca821a3d36bfd0f3715e7b29f955f5153b889066a862e691"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/8e31b1792a754988546249db18aaa50f990fcaecd9abdd7734b451cb4998e86f.mp3",
+          "label": "Вроде ничего так.",
+          "sha256": "457baf161015e60cbf1ef9df885607e6d9c49b0b9b15f58ef7b3790ed150a0aa"
+        },
+        {
+          "file": "sounds/833c219f811ec718f85e678ed1a7e65544dbff8502afca02a39c299493862d32.mp3",
+          "label": "Сейчас немного получше.",
+          "sha256": "f4ea839092a7dbd727e223f7c04917b1f3894cd716d26e151cca5e8581813551"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/1b4e6d17fa2100546c5c814060e9519e019b7200556cb584c81acb929556ff1f.mp3",
+          "label": "Что такое? Что такое?",
+          "sha256": "2a50d830c63024303276ffa3ad5e030b37e25f8b65f064de3a6a25daf0aba57e"
+        },
+        {
+          "file": "sounds/ae9132b71451e7d39c2e342660a1451428c638840d3f31dc2fab1cc52b236ca1.mp3",
+          "label": "Кудыть?",
+          "sha256": "d37a002099e3501f37f80320622b2c08a82cecbda65df3ea02d99de41b8aa2c1"
+        },
+        {
+          "file": "sounds/7540e19bac4f2d088cf9b76ed14273611f311a6d10e9fbe74b9afe9e031a3eca.mp3",
+          "label": "Че такое, э-э, что не так?",
+          "sha256": "e52159d1734856354debec345e9f3f1210af0ddf4fd56ca7f9cc58eb9fecbcf0"
+        },
+        {
+          "file": "sounds/6a3f7cfa23e61141d4d343e45dc5a29a92eca5bff134b4c26316ced41a5e1611.mp3",
+          "label": "Чё отремонтировать?",
+          "sha256": "d7ec6f600b997a7cd5d4d072e6f03f19955855dc5fbbccd1c2ccd30fd3fc213b"
+        },
+        {
+          "file": "sounds/cde5454533fae815b537bc0a736ee2ee92558e1bd2ad33d1bfbc947c291c6737.mp3",
+          "label": "Ай-яй-яй-яй!",
+          "sha256": "206ee146daaeb26225060c423f83ca4cbe428509752f4879a31cf399b409a54b"
+        },
+        {
+          "file": "sounds/5320fb72134b200318e359ae19f9200a6a74963c798a0bf8eeeda553011dcc45.mp3",
+          "label": "То, что мы не бежим еще не значит, что мы хотим сражаться.",
+          "sha256": "b7adb1dce8537205d18991864bbd52deba8d512fdce6065696ffbfa3bdc175d0"
+        },
+        {
+          "file": "sounds/f1e8dc31e893bd05a8f428a639954dee293af4afbd250fb7735c0f9c7e6d23ea.mp3",
+          "label": "Готовы драться!",
+          "sha256": "df8984678ad1287cbfab5e45700f1066f65691d0ea3ad2c91efc9a5911c7a9c5"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/a4296696fc9b58d64aab70da71683400a8cf4b9d16598f44ecdcc04f44897fe0.mp3",
+          "label": "О НЕТ!",
+          "sha256": "b10c58c17920bc26542f1fa9e1a3786126912193109e967770d08ab756a2ad0c"
+        },
+        {
+          "file": "sounds/4c7d8898175c24ab50a1e5d0c135b3716dfac764b5b1c0769bd9a5dc28048728.mp3",
+          "label": "Я ничего такого не делал!",
+          "sha256": "ebb557e750bd1f0f5068f1f95a9b2db1fd68674a43dd97c00b794edfc3dc24b7"
+        },
+        {
+          "file": "sounds/484a91648d381bd0c8ed5922108bb07ec9916a9bc7b6b97d8874233113198be2.mp3",
+          "label": "Не бейте нас больше!",
+          "sha256": "3a6e7b0d4ec9016671d91ba5e51b1f1b0037c1cad8b6574a8e3dce9d72491449"
+        },
+        {
+          "file": "sounds/88af8b6f2d09c2304f3f99a64fbf699f5609f8324b98a9d2781b67d2ae4d4096.mp3",
+          "label": "Вперёд! Э... То есть бежим отсюда!",
+          "sha256": "c48b91ea14f2b8378efb13596d335f937b550a394edb74ea7e2ba70e5b3dd2d2"
+        },
+        {
+          "file": "sounds/4cc707046a9a0d4b70e63b47d5c63d03a91a1e71c78cad249dc50354d6016d5a.mp3",
+          "label": "На помощь!",
+          "sha256": "8fa7f5ece652e2da8884d14953ae07e52c86727fb49cd82054abe6220fde1b90"
+        },
+        {
+          "file": "sounds/b07b26328998bedb1bec8eb34f2b1fd4facea458eaf18088bc98dfcded9e254d.mp3",
+          "label": "Пора сваливать!",
+          "sha256": "b96ee897cae83fdaf88214795d75c20653ce9c2ecba6718bf282ac3f0fd64c0a"
+        },
+        {
+          "file": "sounds/69900abdc41233ab9383a557775757e77319db16ff4f794e49d552829872dcfa.mp3",
+          "label": "Мы не хотим умирать!",
+          "sha256": "23d3cf674f63752ec102756fb3e1a8543612cb141efe0b4b37c5cd9183779f0b"
+        },
+        {
+          "file": "sounds/15b1ccd3ab65e758b65b8084fd5836527afea0ef22cc2d5e53c6c39fdad0e63b.mp3",
+          "label": "БЕЖИМ! ПРЯЧЕМСЯ!",
+          "sha256": "cad76abc71c163656314cb28833df5e3711aa1611506594060107379f9e4d795"
+        },
+        {
+          "file": "sounds/4741f5c7dd0b7ac9415a5dd50b37a23072f55e3e4101b0a1a34edb17aab754b1.mp3",
+          "label": "Пора сматываться отсюда.",
+          "sha256": "b3c07ad697cbc08961af5650372b8b743930669f771d1517fcd6a50287290000"
+        },
+        {
+          "file": "sounds/4b689734b845327e3f4fac01d180924cedc9e1b053677f0cfa5553804be5ee68.mp3",
+          "label": "Нет уж, обратно в эту бойню мы не вернемся.",
+          "sha256": "ff75209d2f0971163a98f1dd14fb07ebaf834be8558a6b484a578300f5ffe1cc"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/484a91648d381bd0c8ed5922108bb07ec9916a9bc7b6b97d8874233113198be2.mp3",
+          "label": "Не бейте нас больше!",
+          "sha256": "3a6e7b0d4ec9016671d91ba5e51b1f1b0037c1cad8b6574a8e3dce9d72491449"
+        },
+        {
+          "file": "sounds/88af8b6f2d09c2304f3f99a64fbf699f5609f8324b98a9d2781b67d2ae4d4096.mp3",
+          "label": "Вперёд! Э... То есть бежим отсюда!",
+          "sha256": "c48b91ea14f2b8378efb13596d335f937b550a394edb74ea7e2ba70e5b3dd2d2"
+        },
+        {
+          "file": "sounds/a4296696fc9b58d64aab70da71683400a8cf4b9d16598f44ecdcc04f44897fe0.mp3",
+          "label": "О НЕТ!",
+          "sha256": "b10c58c17920bc26542f1fa9e1a3786126912193109e967770d08ab756a2ad0c"
+        },
+        {
+          "file": "sounds/4cc707046a9a0d4b70e63b47d5c63d03a91a1e71c78cad249dc50354d6016d5a.mp3",
+          "label": "На помощь!",
+          "sha256": "8fa7f5ece652e2da8884d14953ae07e52c86727fb49cd82054abe6220fde1b90"
+        },
+        {
+          "file": "sounds/b07b26328998bedb1bec8eb34f2b1fd4facea458eaf18088bc98dfcded9e254d.mp3",
+          "label": "Пора сваливать!",
+          "sha256": "b96ee897cae83fdaf88214795d75c20653ce9c2ecba6718bf282ac3f0fd64c0a"
+        },
+        {
+          "file": "sounds/69900abdc41233ab9383a557775757e77319db16ff4f794e49d552829872dcfa.mp3",
+          "label": "Мы не хотим умирать!",
+          "sha256": "23d3cf674f63752ec102756fb3e1a8543612cb141efe0b4b37c5cd9183779f0b"
+        },
+        {
+          "file": "sounds/15b1ccd3ab65e758b65b8084fd5836527afea0ef22cc2d5e53c6c39fdad0e63b.mp3",
+          "label": "БЕЖИМ! ПРЯЧЕМСЯ!",
+          "sha256": "cad76abc71c163656314cb28833df5e3711aa1611506594060107379f9e4d795"
+        },
+        {
+          "file": "sounds/4741f5c7dd0b7ac9415a5dd50b37a23072f55e3e4101b0a1a34edb17aab754b1.mp3",
+          "label": "Пора сматываться отсюда.",
+          "sha256": "b3c07ad697cbc08961af5650372b8b743930669f771d1517fcd6a50287290000"
+        },
+        {
+          "file": "sounds/4b689734b845327e3f4fac01d180924cedc9e1b053677f0cfa5553804be5ee68.mp3",
+          "label": "Нет уж, обратно в эту бойню мы не вернемся.",
+          "sha256": "ff75209d2f0971163a98f1dd14fb07ebaf834be8558a6b484a578300f5ffe1cc"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/5e428d13caaf9914383221820591416989fc85a68386237b5bd727b4447e8405.mp3",
+          "label": "Что опять?",
+          "sha256": "505d62ab0c31aa0cc7d38aba5b1087217c5609115d11fd4e188833bcc1035fb9"
+        },
+        {
+          "file": "sounds/7b3f7effe6b87d31a71c097f5b61595791e53c13768b13b8a24cb751fa29602e.mp3",
+          "label": "Ладно, ладно!",
+          "sha256": "e944e7f36ea098b2d76e6f025c0adb71d6748379d59d72ff422d2c11ae41cb53"
+        },
+        {
+          "file": "sounds/0a90e25ea37d2a8d25c9dc7a446ca79f7c6a396aafa99f53d4a0c41b4a15e176.mp3",
+          "label": "Что такое? Что случилось? Куда мы идем?",
+          "sha256": "52fb585abcc77f6a7cb703f8f280ce6c850c86a7652e89dc2923ba035a73f892"
+        },
+        {
+          "file": "sounds/d4d30db2996a09cacc772d42b92a88d1b8b48d4d7fd51544b34cf1158f090529.mp3",
+          "label": "А мы ведь не пойдем туда, где страшно, правда?",
+          "sha256": "1437f817b0062b08b086e1bc9754fb7aacf1850cc8dfb021120f1a0807659c21"
+        },
+        {
+          "file": "sounds/e9cbccf6085c65397c162734aaee81554e24d62aceed6b011d41cfebe69ecef2.mp3",
+          "label": "Идем-идем.",
+          "sha256": "b6f8a7ed93552acfff12c75eda29e6585369252c7998b4354ed4714425e9a684"
+        }
+      ]
+    }
+  },
+  "description": "Русские реплики: Гретчины (Орки), Dawn of War. Голосовые события работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": ["gaming", "warhammer", "dawn-of-war", "russian", "builder"]
+}

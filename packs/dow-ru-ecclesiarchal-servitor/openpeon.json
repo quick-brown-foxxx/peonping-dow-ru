@@ -1,0 +1,106 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-ecclesiarchal-servitor",
+  "display_name": "Dawn of War RU — Сервитор Экклезиархии",
+  "version": "0.1.0",
+  "language": "ru",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/f5a9e434e8561dc4996b8253fc2752a3b1c8dc83a49ec028f6b0f8a250875286.mp3",
+          "label": "Я служу Сестрам.",
+          "sha256": "88cb51d6016b37de08c64f2c89ebf93dc14bc4d27b16f25a26e6746105f955f0"
+        },
+        {
+          "file": "sounds/6fe6d98e37de835e57cc9e9690d2f2f734bed5f5a9520ea9448b9942d5ff1838.mp3",
+          "label": "Дух Бога-Машины поет во мне.",
+          "sha256": "58033fd5a93339a6a81867ca5935f91b50a20e8706939d3e21f3be2b4a21ae42"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/f802d2cc29623d37cd05c7c37d397e9932964977c6f30008669682c080151ac7.mp3",
+          "label": "Выполняю.",
+          "sha256": "d8cc9538d09f8accc18c77dd5f7f5ffecf4aca610776a937c3287226d009ae7b"
+        },
+        {
+          "file": "sounds/bea61fffc172167d455895edace97672b38855d4f6b08515be6fd067b5da6c5c.mp3",
+          "label": "Инструкции получены.",
+          "sha256": "8d5fdfbe74ee00c708930562b860a515ef9eb0b0bf7d99b686764bf9b9f6586b"
+        },
+        {
+          "file": "sounds/8a3fdbb855782856e57b0964605079bbe929f2ef035fb2c5d39682d368ce817e.mp3",
+          "label": "Строительный протокол утвержден",
+          "sha256": "e6c326589183827f1fbc724fca00588c8c3ac20c7064ca43827902a194904b8c"
+        },
+        {
+          "file": "sounds/13138dfe55c898582664dd46de4cadc6c0b53a30588c9b13e797c3d45b82e64b.mp3",
+          "label": "Все будет сделано..",
+          "sha256": "9a7dd12adaa0a684196716b3385406350e3366fc559274fb48152d34c8eb4bc8"
+        },
+        {
+          "file": "sounds/bafc823eab8e2108b511636d286792775887520ba5fe91b8608d121ea4df5c4f.mp3",
+          "label": "Я предназначен для этого.",
+          "sha256": "ca09d962b72a034332b88eca6a38c1a7793c23cb2e5eda856fa3c207e5a49708"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/74a06be1724ae9a6876bda202700f6d321ccb64a80861950b11c5b069f787903.mp3",
+          "label": "Служу.",
+          "sha256": "82f52aa14b073701b44cfa2960719922c04d9b861292a87e48bdd81e072837c1"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/01c773df0b8c84628f0480966db6de5277def5847edd33b04f0c1dffc71b899c.mp3",
+          "label": "Покорно жду ваших приказаний.",
+          "sha256": "9ed6d0780f3df175d57109c8fdcfa2e3356d0e8c621248c61753a7302b36c207"
+        },
+        {
+          "file": "sounds/bd3e85b3e476e62f7cf03edb12c85c81a73c1cb4e61ba00bbcf0e9162a8705d2.mp3",
+          "label": "Как пожелаете.",
+          "sha256": "e15c18c528233e874cdae14efb86452ceccb7a53467ca5fbb7038fc8b47c5a21"
+        },
+        {
+          "file": "sounds/87c0d6787541cb19a83c8c236eca812e031c181a9756dfd06fb66532310a099e.mp3",
+          "label": "На детализацию.",
+          "sha256": "cc58adf925bab00fd1dd6d4c3a90f1f284c3125d2205a5b8e8e9757b366ab4ec"
+        },
+        {
+          "file": "sounds/59e279af4c5d37d25433366a77c93834741a66e5a898cf2bbe07e30ca2bdfffb.mp3",
+          "label": "Как прикажете.",
+          "sha256": "88f06f1aa8c221478bb6d256958810da94f8d222fddfed63f81b06c06662b40e"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/70c5a88acdf568affcc9d2aa9f9ccd896340976d41abf8a30e336e15767232a9.mp3",
+          "label": "Подчиняюсь.",
+          "sha256": "428d4c3ee6dcc5066297b4de7334d2a295709d785378d8031d2d79b9fc527e5c"
+        },
+        {
+          "file": "sounds/448fdb46dfdd41a18cb4b8e8d960ec4c539f695b2b3b532e418c62ee4e9b613d.mp3",
+          "label": "Ваша воля будет исполнена.",
+          "sha256": "a2387388b3173458c49f16fbd90a785114589fe0742f5113e0fd5e108fcd2a01"
+        }
+      ]
+    }
+  },
+  "description": "Русские реплики: Сервитор Экклезиархии (Сёстры Битвы), Dawn of War. Голосовые события работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": ["gaming", "warhammer", "dawn-of-war", "russian", "builder"]
+}

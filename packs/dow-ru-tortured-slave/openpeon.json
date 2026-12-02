@@ -1,0 +1,134 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-tortured-slave",
+  "display_name": "Dawn of War RU — Измученные рабы",
+  "version": "0.1.0",
+  "language": "ru",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/df4773e4d20360ac7949e6a0d12cd8ab08b049f014d5182925734b780a259df4.mp3",
+          "label": "Они обещали, что я буду строить и меня не будут бить.",
+          "sha256": "05fcd4288c780571e319ddc471ac2cd6ef13029d37134c9839cafca97d8aae29"
+        },
+        {
+          "file": "sounds/15ab3ed846e0e56a1405e0f72254ad4b7b14396e0bc4356e5e62c0f4b4a7d1a1.mp3",
+          "label": "И я готов!",
+          "sha256": "cf5212ad90a6ab62d461b0f7302c1d23686030074763208f93ee910a506a338b"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/a250c1de925d4eb95064914fb2916523a064e31ae38bb6282dc5310e7b51bf5a.mp3",
+          "label": "Иду…иду",
+          "sha256": "237da5334648e901a7c006c16699ed85b4272cb10100446b54faffa374767170"
+        },
+        {
+          "file": "sounds/586733231c3da766b4b1b0ba1a15de66c6d7b32a0ba97f01171ec4fcf5de4b3d.mp3",
+          "label": "Выполняю ваше приказание.",
+          "sha256": "b54f7ef5151eac7b0946b5efeceddfa269b0549936c05fbfb68fd9910208e790"
+        },
+        {
+          "file": "sounds/8e27286edd26faea5f66bcbcc26249149f344786f7c065dfc887b7d1cdea4db3.mp3",
+          "label": "Семя посажено.",
+          "sha256": "df2c7030ec35d099518268850a5ce4609eb76a227cc52cceae090583ca984989"
+        },
+        {
+          "file": "sounds/a8342b0b392626c20bb1bd5fe9a72de5b04f8d125a2b57703723c65b972affb7.mp3",
+          "label": "Да.",
+          "sha256": "be13bed5d6d49b055e854a2235b6d812a0994c29f98fd05efb4c16c46bf6f5fb"
+        },
+        {
+          "file": "sounds/9caa85ac0a4a765c9060fc126d88622e0dd60e7fc76840066c538442819fce93.mp3",
+          "label": "Будет сделано.",
+          "sha256": "a7fd0302f1fa1ba99d500e7e63c9716c847fc1ce1cae1b648b885d0dfcb7b67c"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/126c3a52aeb831cce52cb2a85af71ae156df574401aca479e097e1a5b0539cff.mp3",
+          "label": "И сделано.",
+          "sha256": "2f8b780c4c67236d8c616251fc99ac2709117e02df6044f450cab3ec7b9c425c"
+        },
+        {
+          "file": "sounds/ac7bb7808748c67fd56bfd4300ed83625227b87c17e4795bc25e3a3a4aa8e1dc.mp3",
+          "label": "Свободен!",
+          "sha256": "2d1791b547fda0895bc969143d522dd41cbca82a9fbaef61033f0586553f1563"
+        },
+        {
+          "file": "sounds/1e85fd127d883fc0423f4613576f1e2f6854975090679ffb7d0ef76f600eacd4.mp3",
+          "label": "Я выбрался отсюда живым!",
+          "sha256": "66fef78c3cd5cc20a0a081c938ea38bc7c376176167382c19c0cf7d8d2490789"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/0aaccd0cef1212118042901d75eb95f0aa1b458365c7361a154123a1d9cac35b.mp3",
+          "label": "Хм?",
+          "sha256": "1b65a84c1b64dfff900c469ed735711d268e6ff274a07f3fe6d60127abe7cf30"
+        },
+        {
+          "file": "sounds/423631e23b3be7d0217da8669680fe8b32aed1213165628a912cf93a91046d1d.mp3",
+          "label": "Куда?",
+          "sha256": "f48f27255c443153b0a19e07cfed7bee2e19ca7c8586fb891f640d9e1fb9d110"
+        },
+        {
+          "file": "sounds/2c88a3a344e272fe8f9b68ed04eb1a558966df5db8374e9f4ca3a62f6e3d548b.mp3",
+          "label": "Я должен?",
+          "sha256": "1cda790fbd5f5e912b9cb20ec2b66d8190f52f8cd9252682f15da035f24b00d2"
+        },
+        {
+          "file": "sounds/3eff6f9cf601f8f13ccce71deefb02914c1cc251fa86f9ce8fb97d6678f39f3c.mp3",
+          "label": "Т-т-туда?..",
+          "sha256": "7b727270b812fa08134427ab44c087e1558a09ed10e1949f268c9962646067ab"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/555b947ffd0ef0824052af78f12f7c5c6a896bdfbcc1ae7ea49ef72a38b9f251.mp3",
+          "label": "Ужас!",
+          "sha256": "26e55140854ae5918cf037c6d32fe5df6661e61a97cd1be8d3df24463bc9a688"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/555b947ffd0ef0824052af78f12f7c5c6a896bdfbcc1ae7ea49ef72a38b9f251.mp3",
+          "label": "Ужас!",
+          "sha256": "26e55140854ae5918cf037c6d32fe5df6661e61a97cd1be8d3df24463bc9a688"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/fe08fa5bcd2540327d5a840fddf17bbe9108b6ac87327502d4dfc63a947b3779.mp3",
+          "label": "Никогда! Никогда! Ну ладно.",
+          "sha256": "78896163b57a8c05dc47bfef55444776f45666f4b55abd2aa2a6fae28b3ab4ad"
+        },
+        {
+          "file": "sounds/347f1d926b56da87957c41d6f3ede3116dc48e44872bf3437fb0c54fc8ba81ea.mp3",
+          "label": "Нет. Только не хлыст!",
+          "sha256": "dfce01a219d1cd44104d4a51b68cae37fd6d39b604a24ccaade940f51b340986"
+        }
+      ]
+    }
+  },
+  "description": "Русские реплики: Измученные рабы (Тёмные Эльдары), Dawn of War. Голосовые события работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": ["gaming", "warhammer", "dawn-of-war", "russian", "builder"]
+}

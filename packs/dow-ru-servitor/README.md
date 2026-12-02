@@ -1,14 +1,23 @@
 # Dawn of War RU — Сервитор
 
-Локальный набор CESP 1.0, версия 0.1.0.
+Космодесант. Набор CESP 1.0, версия 0.1.0. Только речь: 13 отдельных MP3.
 
-- `session.start`: вариантов — 3
-- `task.acknowledge`: вариантов — 11
-- `task.complete`: вариантов — 2
-- `input.required`: вариантов — 2
-- `resource.limit`: вариантов — 2
-- `user.spam`: вариантов — 4
+## События
 
-Ошибки не озвучиваются.
+| Категория          | Вариантов |
+| ------------------ | --------: |
+| `session.start`    |         3 |
+| `task.acknowledge` |        11 |
+| `task.complete`    |         2 |
+| `input.required`   |         2 |
+| `task.error`       | Выключено |
+| `resource.limit`   |         2 |
+| `user.spam`        |         4 |
 
-После установки PeonPing импортируйте эту папку командой `peon packs install-local PATH_TO_THIS_DIRECTORY`.
+## Установка
+
+После установки PeonPing выполните из корня репозитория:
+
+```sh
+peon packs install-local "packs/dow-ru-servitor"
+```

@@ -1,0 +1,101 @@
+{
+  "cesp_version": "1.0",
+  "name": "dow-ru-bonesinger",
+  "display_name": "Dawn of War RU — Костопев",
+  "version": "0.1.0",
+  "language": "ru",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/d972abb7dfd954271e1384c0fa113ab2c37acaea0cd7cb83019a8ff504f1ab0f.mp3",
+          "label": "Я готова ваять.",
+          "sha256": "4dae1e2d841540ba84735fbf3742bf93c95be4f4a3fde495569a63771417c8a6"
+        },
+        {
+          "file": "sounds/d3aec6f32187426ad5e230ca971f909eea46abdb79f4366434fb22901fa7d723.mp3",
+          "label": "Мир поёт мне песнь, и чудный ответ рождается в глубине моей души.",
+          "sha256": "ff099cce14258192cb74e4cbeaed54ccf828803be60f5d876be306c4af831497"
+        },
+        {
+          "file": "sounds/6b35c340d2cb0a50611bc2d30c21b3a94da4e86093a2efcfe29c9ad2668ae7f5.mp3",
+          "label": "Приведи меня туда, где готовы услышать песнь Эльдаров.",
+          "sha256": "3b8ea381cf932f7538dedbad013c8664be7568f80be693bc4206c103154f27f2"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/d9e4eca9280fed4389b766e9835d52fb18e2d93310c5cc43bf0b8e591e65cb64.mp3",
+          "label": "Моя музыка изменит мироздание.",
+          "sha256": "19df09987dbd61643f6c9bdf5f95876363b5b5b24c0eea41550821eba4bb4eb3"
+        },
+        {
+          "file": "sounds/031fefd1a1704fec5329422b5d05b10c889bb9fa208d75ee2480b637d35240ed.mp3",
+          "label": "Я вызову это из Варпа.",
+          "sha256": "325a9ce886a5d2b55007a715de8b71a801ba90882d0b4dc13183ab8e919e9409"
+        },
+        {
+          "file": "sounds/9b2045722fa3663dc3a662ba986d3bee19804ea8d9eb54feb5cad7f97ed6b2eb.mp3",
+          "label": "Вы получите все, что необходимо.",
+          "sha256": "9209ff4a4070fcfa3f32ba066469c5a2d1ab555b69a92b92c1071d06df6b290e"
+        },
+        {
+          "file": "sounds/3873b6b6e6670fd8272340d9187cb5861cbedb73f51a40fa5dad2a776d3b6c25.mp3",
+          "label": "Ничто не избежит песни создания.",
+          "sha256": "20a4d18a39d8c8de06de622ddacd5905773c94f5286dfb378e30fa78e283d2fe"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/188d5fee38a26f294655d9ab380311ef4795b818d9a7cd97875b5c39c213c22b.mp3",
+          "label": "Взирайте! Моя музыка несет перемены.",
+          "sha256": "5b4496f8e0437765fd44aa59a4e25ed2ed1282198fac2f261cb23bc030a5d835"
+        },
+        {
+          "file": "sounds/8cfb37c2107b6e9c6f279d3cddad9fbaf56b6cb8a8cca40dc1e901c29759f894.mp3",
+          "label": "Моя музыка - столп, на котором зиждется мироздание.",
+          "sha256": "102f13ff65b930eb7c8702bc6d0969673ef36a509b0b29b1422adc293785a5e3"
+        },
+        {
+          "file": "sounds/2dc5ef62337a29fd787866e7b145f04bfb7aed5454f85c93ea3598eb68434071.mp3",
+          "label": "Мы творим судьбу, а судьба творит нас.",
+          "sha256": "aff6d3bcb05024be3dae686be0dff6df6414d164d8284c43c489740db05ba96f"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/e8c7e74b7b81d64702a98c029d455241f229ca169f5b3e2d80051abf3ec4656e.mp3",
+          "label": "Мне начать песнь здесь?",
+          "sha256": "2834de30ee6543fb13317f92be3009189db93642cf895f7b73d8a5fc2476a24d"
+        },
+        {
+          "file": "sounds/da89ebc12417b61452fdfd68bbdaed76dc571630c12afba5814e1a8b82ee469e.mp3",
+          "label": "Покажи мне место, готовое принять дар Эльдаров.",
+          "sha256": "161462109a22af2235f198606a0e683eb1da5e7e91c3225b1c35dea3fe59f911"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/9b2045722fa3663dc3a662ba986d3bee19804ea8d9eb54feb5cad7f97ed6b2eb.mp3",
+          "label": "Вы получите все, что необходимо.",
+          "sha256": "9209ff4a4070fcfa3f32ba066469c5a2d1ab555b69a92b92c1071d06df6b290e"
+        }
+      ]
+    }
+  },
+  "description": "Русские реплики: Костопев (Эльдары), Dawn of War. Голосовые события работы ИИ-агента.",
+  "author": {
+    "name": "quick-brown-foxxx",
+    "github": "quick-brown-foxxx"
+  },
+  "homepage": "https://github.com/quick-brown-foxxx/peonping-dow-ru",
+  "tags": ["gaming", "warhammer", "dawn-of-war", "russian", "builder"]
+}

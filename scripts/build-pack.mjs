@@ -17,6 +17,7 @@ const categories = new Set([
 const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
 // Общие категории используют один файл записи; входной выбор передаётся явно.
+// Хеш различает варианты озвучки с одинаковым исходным ID игры.
 function build(selectionFile, mediaDirectory, outputDirectory) {
   const selection = JSON.parse(fs.readFileSync(selectionFile, "utf8"));
   assert(
@@ -81,8 +82,10 @@ function build(selectionFile, mediaDirectory, outputDirectory) {
     manifest.categories[event.key] = {
       sounds: event.phrases.map((id) => {
         assert(
-          typeof id === "string" && /^\d+$/.test(id) && clips.has(id),
-          "Неизвестный ID исходной записи.",
+          typeof id === "string" &&
+            /^(?:\d+|[a-f0-9]{64})$/.test(id) &&
+            clips.has(id),
+          "Неизвестный ID записи.",
         );
         const clip = clips.get(id);
         assert(
@@ -149,13 +152,13 @@ function build(selectionFile, mediaDirectory, outputDirectory) {
 // Интерфейс командной строки: без установки, операций Git и изменений настроек компьютера.
 if (process.argv.includes("--help") || process.argv.includes("-h")) {
   console.log(
-    "Использование: node scripts/build-servitor.mjs SELECTION_JSON MEDIA_DIRECTORY OUTPUT_DIRECTORY",
+    "Использование: node scripts/build-pack.mjs SELECTION_JSON MEDIA_DIRECTORY OUTPUT_DIRECTORY",
   );
   console.log(
     "Входной JSON содержит pack_name, display_name, language, events и clips.",
   );
   console.log(
-    "Событие: key, enabled, phrases — список source_id. Запись: source_id, id, text, sha256.",
+    "Событие: key, enabled, phrases — список source_id. Запись: source_id, id, text, sha256. source_id — числовой ID игры или 64-значный хеш записи.",
   );
 } else {
   try {
